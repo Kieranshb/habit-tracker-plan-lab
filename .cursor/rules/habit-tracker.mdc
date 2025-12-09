@@ -1,0 +1,16 @@
+# Habit Tracker Project Rules
+
+## Code Standards
+- Use TypeScript for all new files
+- Keep components small and focused
+- Follow React best practices (functional components, hooks)
+
+## Scope Management
+- Respect MVP scope from @.cursor/plans/habit-tracker-mvp.md
+- Do not add features marked as "Out of Scope" or "V2+"
+- When in doubt, defer to MVP-first approach
+
+## Planning Guidelines
+- Follow @anti-pitfall-guidelines when updating or creating new plans
+- Maintain dependency awareness when adding new features
+- Keep iterations focused and independently valuable
